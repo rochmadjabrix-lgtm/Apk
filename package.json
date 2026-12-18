@@ -3,6 +3,9 @@
   "version": "1.0.0",
   "private": true,
   "description": "Aplikasi absensi hadir dan pulang",
+  "scripts": {
+    "build": "mkdir -p www && cp index.html app.js style.css www/"
+  },
   "dependencies": {
     "@capacitor/android": "^6.2.0",
     "@capacitor/cli": "^6.2.0",
