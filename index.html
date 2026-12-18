@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Absensi</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div id="clock">--:--:--</div>
+  <div id="date"></div>
+  <div id="dayinfo"></div>
+</header>
+<main>
+  <section class="card">
+    <h2>Absen Hadir</h2>
+    <p class="win" id="hadirWin"></p>
+    <p class="stat" id="hadirStat"></p>
+    <button id="btnHadir" disabled>Absen Hadir</button>
+  </section>
+  <section class="card">
+    <h2>Absen Pulang</h2>
+    <p class="win" id="pulangWin"></p>
+    <p class="stat" id="pulangStat"></p>
+    <button id="btnPulang" disabled>Absen Pulang</button>
+  </section>
+  <section class="card">
+    <h2>Alarm Pengingat</h2>
+    <p class="small" id="alarmInfo"></p>
+    <button id="btnAlarm" class="sec">Aktifkan / Perbarui Alarm</button>
+  </section>
+  <section class="card">
+    <h2>Riwayat 14 Hari</h2>
+    <div id="hist"></div>
+  </section>
+  <section class="card">
+    <h2>Libur Tambahan</h2>
+    <p class="small" id="liburNote"></p>
+    <div class="row"><input type="date" id="inLibur"><button id="btnAddLibur">Tambah</button></div>
+    <div id="liburList"></div>
+  </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

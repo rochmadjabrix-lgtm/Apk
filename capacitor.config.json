@@ -1,0 +1,6 @@
+{
+  "appId": "id.absensi.app",
+  "appName": "Absensi",
+  "webDir": "www",
+  "android": { "allowMixedContent": false }
+}
